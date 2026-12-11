@@ -561,7 +561,7 @@
           <div class="banner-title" id="bannerTitle">MAIN STAGE &amp; PENLIGHT SEA</div>
           <div class="banner-sub" id="bannerSub">MULTI-VENUE COUNTDOWN · UNDER VOTE · PACKING CHECKLIST</div>
         </div>
-        <div class="banner-clock" id="targetClock">目標時刻: --</div>
+        <div class="banner-clock" id="targetClock">開演予定: --</div>
         <div class="penlight-sea" aria-hidden="true"></div>
       </div>
     </section>
